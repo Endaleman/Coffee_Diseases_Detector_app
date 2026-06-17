@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.project.coffeediseasedetectapp.fragments.HomeFragment"
+        android:label="@string/nav_home">
+        <action
+            android:id="@+id/action_home_to_detect"
+            app:destination="@id/navigation_detect" />
+        <action
+            android:id="@+id/action_home_to_history"
+            app:destination="@id/navigation_history" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_detect"
+        android:name="com.project.coffeediseasedetectapp.fragments.DetectFragment"
+        android:label="@string/nav_detection" />
+
+    <fragment
+        android:id="@+id/navigation_settings"
+        android:name="com.project.coffeediseasedetectapp.fragments.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+    <fragment
+        android:id="@+id/navigation_history"
+        android:name="com.project.coffeediseasedetectapp.fragments.HistoryFragment"
+        android:label="@string/nav_history">
+        <action
+            android:id="@+id/action_historyFragment_to_historyDetailFragment"
+            app:destination="@id/navigation_history_detail" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_history_detail"
+        android:name="com.project.coffeediseasedetectapp.fragments.HistoryDetailFragment"
+        android:label="@string/detection_results" />
+
+</navigation>

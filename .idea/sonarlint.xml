@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SonarLintProjectSettings">
+    <option name="moduleMapping">
+      <map>
+        <entry key="CoffeeDiseaseDetectApp" value="coffeediseasedetectapp" />
+        <entry key="CoffeeDiseaseDetectApp.app" value="coffeediseasedetectapp.app" />
+        <entry key="CoffeeDiseaseDetectApp.app.androidTest" value="coffeediseasedetectapp.app.androidTest" />
+        <entry key="CoffeeDiseaseDetectApp.app.main" value="coffeediseasedetectapp.app.main" />
+        <entry key="CoffeeDiseaseDetectApp.app.unitTest" value="coffeediseasedetectapp.app.unitTest" />
+      </map>
+    </option>
+  </component>
+</project>

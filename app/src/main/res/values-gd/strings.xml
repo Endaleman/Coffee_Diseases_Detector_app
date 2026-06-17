@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bunni Dhukkuba Beekuu</string>
+    
+    <!-- Common -->
+    <string name="settings">Qindaawaa</string>
+    <string name="language">Afaan</string>
+    <string name="scan_now">Amma Ilaali</string>
+    <string name="back_to_home">Mana Deebi\'i</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">Mana</string>
+    <string name="nav_detect">Beekuu</string>
+    <string name="nav_history">Seenaa</string>
+    <string name="nav_settings">Qindaawaa</string>
+    
+    <!-- Home Screen -->
+    <string name="app_title">Bunni Dhukkuba Beekuu</string>
+    <string name="welcome_message">Baga Bunni Dhukkuba Beekuu\'tti Dhuftan</string>
+    <string name="app_description">Dhukkuba biqiltoota bunaa suura kaasuu ykn fe\'uun salphaatti beekaa. Firii fi gorsa afaanota adda addaan argadhaa.</string>
+    <string name="start_detection">Beekuu Jalqabi</string>
+    
+    <!-- Detection Screen -->
+    <string name="camera">Kaameeraa</string>
+    <string name="gallery">Gaallarii</string>
+    <string name="detect_disease">Dhukkuba Beeki</string>
+    <string name="analyzing">Suura xiinxalaa jira...</string>
+    <string name="select_image">Suura Filadhu</string>
+    <string name="camera_permission_required">Hayyama kaameeraa barbaachisa</string>
+    <string name="failed_load_image">Fe\'uun suura hin milkoofne</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_results">Bu\'aawwan Beekuu</string>
+    <string name="disease_label">Dhukkuba: %1$s</string>
+    <string name="confidence_label">Mirkaneessa: %1$d%%</string>
+    <string name="recommendations_label">Gorsawwan</string>
+    <!-- Advanced AI Prompt and Recommendations -->
+    <string name="ai_prompt_label">AI Beekumsa Odeeffannoo</string>
+    <string name="advanced_berry_prompt">AI: Based on the leaf and berry symptoms, this plant may be affected by Coffee Berry Disease (CBD). This disease can severely damage berries, especially during wet seasons. Immediate action is recommended.</string>
+    <string name="advanced_wilt_prompt">AI: The plant shows symptoms of Coffee Wilt Disease (CWD). This disease can cause rapid wilting and death of plants. Immediate intervention is critical.</string>
+    <string name="advanced_rust_prompt">AI: Coffee Leaf Rust (CLR) has been detected. This fungal disease spreads quickly and can cause significant yield loss if not controlled.</string>
+    <string name="advanced_unknown_prompt">AI: Dhukkuba ifatti adda baasu hin dandeenye. Beekumsa dabalataa argachuuf ogeessa qonnaa gaafadhu ykn suura dabalataa galchi.</string>
+    <string name="advanced_berry_recommendation">1. Firii fi baala miidhaman balleessi.\n2. Dawaa funyoo qoratame fayyadami.\n3. Qolaa qotuu fi qopheessuun qilleensa akka seenu taasisi.\n4. Bishaan gara gubbaa irraa hin buusin.\n5. Mallattoolee haaraa torbaan torbaan ilaali.</string>
+    <string name="advanced_wilt_recommendation">1. Biqiltoota miidhaman balleessi.\n2. Meeshaalee erga fayyadamee booda qulqulleessi.\n3. Dirree dhukkubni keessa jiru irratti hin biqilchin.\n4. Qonna jijjiiramaa fayyadami.\n5. Sanyii jajjaboo filadhu yoo jiraate.</string>
+    <string name="advanced_rust_recommendation">1. Dawaa kopparii qabuu yeroo jalqaba mallattoo fayyadami.\n2. Baala miidhaman balleessi.\n3. Fageenya biqiltootaa sirriitti eegii.\n4. Sanyii bunaa jajjaboo filadhu.\n5. Qulqullina lafa eegii.</string>
+    <string name="advanced_unknown_recommendation">Beekumsa dabalataa fi gorsa argachuuf ogeessa bunaa ykn gorsaa naannoo dubbisi.</string>
+    
+    <!-- Disease Names -->
+    <string name="coffee_berry_disease">Dhukkuba Firii Bunaa (CBD)</string>
+    <string name="coffee_wilt_disease">Dhukkuba Goguu Bunaa (CWD)</string>
+    <string name="coffee_rust_disease">Dhukkuba Sibiila Bunaa (CLR)</string>
+    <string name="unknown_disease">Dhukkuba Hinbeekamne</string>
+    
+    <!-- Recommendations -->
+    <string name="berry_recommendation">Dhukkuba Firii Bunaaf: Dawaa siifrii qabu fayyadami, qulqullina qonnaa eegi, firii miidhame balleessi. Bishaan akka yaatu fi qilleensi akka seenu taasisi.</string>
+    <string name="wilt_recommendation">Dhukkuba Goguu Bunaaf: Biqiltoota miidhaman balleessi, meeshaalee qonna dhibee hin qabne fayyadami, qulqullina qonnaa eegi. Yeroo qottu hidda akka hin miidhamnetti of eeggadhu.</string>
+    <string name="rust_recommendation">Dhukkuba Sibiila Bunaaf: Dawaa siifrii qabu fayyadami, fageenya biqiltoota sirrii ta\'e mirkaneessi, xaa\'oo madaalawaa fayyadami. Baala miidhame balleessi.</string>
+    <string name="recommendation_unknown">Maaloo gorsa sirrii argachuuf ogeessa bunaa gaafadhu.</string>
+    
+    <!-- History Screen -->
+    <string name="detection_history">Seenaa Beekuu</string>
+    <string name="no_history">Seenaan beekuu hin jiru</string>
+    <string name="basic_information">Odeeffannoo Bu\'uuraa</string>
+    <string name="expert_information">Odeeffannoo Ogeessaa</string>
+    <string name="notes">Yaadannoo</string>
+    <string name="location_not_available">Bakki hin galmoofne</string>
+    <string name="weather_not_available">Haalli qilleensaa hin galmoofne</string>
+    <string name="soil_type_not_available">Gosti biyyee hin galmoofne</string>
+    <string name="plant_age_not_available">Umurii biqiltuu hin galmoofne</string>
+    <string name="no_notes_available">Yaadannoon dabalataa hin jiru</string>
+    
+    <!-- Settings -->
+    <string name="language_settings">Qindaawaa Afaanii</string>
+    <string name="select_language">Afaan Filadhu</string>
+    <string name="theme_settings">Qindaawaa Bifa</string>
+    <string name="dark_mode">Bifa Dukkana</string>
+    <string name="about_app">Waa\'ee Appii</string>
+    <string name="version">Fooyya\'a 1.0</string>
+    
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_amharic">አማርኛ</string>
+    <string name="language_gedeo">ቡና ሀሞ ኢላንቾ</string>
+    <string name="language_scottish_gaelic">Gàidhlig</string>
+    
+    <!-- Language Names -->
+    <string-array name="languages">
+        <item>English</item>
+        <item>አማርኛ (Amharic)</item>
+        <item>Afaan Oromoo</item>
+        <item>ቡና ሀሞ ኢላንቾ (Gedeo)</item>
+        <item>Gàidhlig (Scottish Gaelic)</item>
+    </string-array>
+    
+    <!-- Scottish Gaelic Translations -->
+    <string name="home">Dachaigh</string>
+    <string name="detection">Lorg</string>
+    <string name="about">Mu dheidhinn</string>
+    <!-- <string name="nav_detect">Lorg</string> -->
+    <string name="error">Mearachd</string>
+    <string name="copy_recommendation">Dèan lethbhreac de na molaidhean</string>
+    <string name="recommendation_leaf_spot">1. Thoir air falbh na duilleagan air a bheil buaidh
+2. Cleachd fungicide iomchaidh
+3. Dèan cinnteach gu bheil drèanadh ceart ann
+4. Seachain uisgeachadh os cionn
+5. Cùm suas beathachadh nan lusan</string>
+    <string name="ok">Ceart ma-thà</string>
+</resources>

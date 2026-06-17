@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Buna Dhibee Arguu</string>
+    
+    <!-- Navigation -->
+    <string name="home">Mana</string>
+    <string name="detect">Arguu</string>
+    <string name="settings">Qindaawaa</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">Baga nagaan dhuftan</string>
+    <string name="app_description">Kaameeraa ykn suuraa fayyadamuun dhibee buna argaa</string>
+    <string name="start_detection">Arguu Jalqabi</string>
+    <string name="app_title">Buna Dhibee Arguu</string>
+    
+    <!-- Detection Screen -->
+    <string name="camera">Kaameeraa</string>
+    <string name="gallery">Suuraawwan</string>
+    <string name="detect_disease">Dhibee Arguu</string>
+    <string name="analyzing">Xinxalaa jira...</string>
+    <string name="select_image">Maaloo dursa suuraa filadhu</string>
+    <string name="camera_permission_required">Hayyama kaameeraa barbaachisaadha</string>
+    <string name="failed_load_image">Suuraa feuu hin dandeenye</string>
+    <string name="scan_now">Amma Ilaali</string>
+    <string name="back_to_home">Gara Manaatti Deebi</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_results">Buaa Qorannoo</string>
+    <string name="disease_result">Dhibee: %1$s</string>
+    <string name="recommendation">Gorsa: %1$s</string>
+    <string name="confidence_label">Mirkaneessa: %1$d%%</string>
+    <string name="recommendations_label">Gorsa:</string>
+    <string name="disease_label">Dhibee: %1$s</string>
+    
+    <!-- Disease Names -->
+    <string name="coffee_leaf_rust">Waraabessa Baala Bunaa</string>
+    <string name="coffee_berry_disease">Dhibee Firii Bunaa</string>
+    <string name="brown_eye_spot">Quncee Ija Bunnii</string>
+    <string name="disease_leaf_rust">Waraabessa Baala Bunaa</string>
+    <string name="disease_leaf_spot">Quncee Baala Bunaa</string>
+    
+    <!-- Recommendations -->
+    <string name="rust_recommendation">Dawaa siifrii qabu fayyadami</string>
+    <string name="berry_recommendation">Dawaa dhibee balleessu sirrii fayyadami</string>
+    <string name="spot_recommendation">Baala miidhame balleessi</string>
+    <string name="recommendation_leaf_rust">Dawaa siifrii qabu fayyadami</string>
+    <string name="recommendation_leaf_spot">Baala miidhame balleessi</string>
+    <string name="recommendation_unknown">Ogeessa bunaa gaafadhu</string>
+    
+    <!-- Settings -->
+    <string name="language_settings">Qindaaina Afaanii</string>
+    <string name="select_language">Afaan Filadhu</string>
+    <string name="theme_settings">Qindaaina Bifa</string>
+    <string name="dark_mode">Bifa Dukkana</string>
+    <string name="about_app">Waee Appii</string>
+    <string name="version">Fooyya 1.0</string>
+    <string name="language">Afaan</string>
+    
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_amharic">Amharic</string>
+    <string name="language_gedeo">Afaan Gedeo</string>
+    
+    <!-- Language Names -->
+    <string-array name="languages">
+        <item>English</item>
+        <item>Amharic</item>
+        <item>Afaan Oromoo</item>
+        <item>Afaan Gedeo</item>
+    </string-array>
+</resources>

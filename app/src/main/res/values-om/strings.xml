@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dhukkuba Buna Beekuu</string>
+    
+    <!-- Navigation -->
+    <string name="home">Mana</string>
+    <string name="detection">Beekuu</string>
+    <string name="history">Seenaa</string>
+    <string name="settings">Qindaawaa</string>
+    <string name="about">Waa\'ee</string>
+    <string name="nav_home">Mana</string>
+    <string name="nav_detection">Beekuu</string>
+    <string name="nav_history">Seenaa</string>
+    <string name="nav_settings">Qindaawaa</string>
+    <string name="nav_detect">Dhukkuba Beekuu</string>
+    <string name="back_to_home">Mana Deebi\'i</string>
+    <string name="back">Deebi\'i</string>
+    
+    <!-- Home Screen -->
+    <string name="welcome_message">Baga Dhukkuba Buna Beekuu\'tti Dhuftan</string>
+    <string name="start_detection">Beekuu Jalqabi</string>
+    <string name="app_description">Dhukkuba biqiltoota bunaa suura kaasuu ykn fe\'uun salphaatti beekaa. Firii fi gorsa afaanota adda addaan argadhaa.</string>
+    <string name="app_logo">Logo Appii</string>
+    <string name="view_history">Seenaa Ilaali</string>
+    
+    <!-- Detection Screen -->
+    <string name="take_photo">Suura Kaasi</string>
+    <string name="choose_photo">Suura Filadhu</string>
+    <string name="analyze">Xiinxali</string>
+    <string name="detection_title">Dhukkuba Beekuu</string>
+    <string name="analyzing">Suura xiinxalaa jira…</string>
+    <string name="camera">Kaameeraa</string>
+    <string name="gallery">Gaalarii</string>
+    <string name="select_image">Suura Filadhu</string>
+    <string name="capture_image">Suura Kaasi</string>
+    <string name="select_from_gallery">Gaalarii Keessaa Filadhu</string>
+    <string name="detect_disease">Dhukkuba Beeki</string>
+    <string name="detect">Beeki</string>
+    <string name="camera_permission_required">Hayyama kaameeraa barbaachisa</string>
+    <string name="failed_load_image">Fe\'uun suura hin milkoofne</string>
+    <string name="scan_now">Amma Ilaali</string>
+    <string name="error_during_detection">Yeroo beekuu dogoggorri uumame</string>
+    <string name="detection_error">Dogoggora Beekuu</string>
+    <string name="success">Milkaa\'e</string>
+    <string name="error">Dogoggora</string>
+    
+    <!-- Result Screen -->
+    <string name="result_title">Bu\'aa Beekuu</string>
+    <string name="disease_name">Dhukkuba: %1$s</string>
+    <string name="confidence_level">Mirkaneessa: %1$d%%</string>
+    <string name="recommendations">Gorsawwan:</string>
+    <string name="scan_again">Ammas Ilaali</string>
+    <string name="disease_label">Dhukkuba</string>
+    <string name="recommendations_label">Gorsawwan</string>
+    <!-- Advanced AI Prompt and Recommendations -->
+    <string name="ai_prompt_label">Ibsa AI Diyaagnoosii</string>
+    <string name="advanced_berry_prompt">AI: Based on the leaf and berry symptoms, this plant may be affected by Coffee Berry Disease (CBD). This disease can severely damage berries, especially during wet seasons. Immediate action is recommended.</string>
+    <string name="advanced_wilt_prompt">AI: The plant shows symptoms of Coffee Wilt Disease (CWD). This disease can cause rapid wilting and death of plants. Immediate intervention is critical.</string>
+    <string name="advanced_rust_prompt">AI: Coffee Leaf Rust (CLR) has been detected. This fungal disease spreads quickly and can cause significant yield loss if not controlled.</string>
+    <string name="advanced_unknown_prompt">AI: Dhukkuba ifatti adda baasu hin dandeenye. Beekumsa dabalataa argachuuf ogeessa bunaa gaafadhu ykn suura dabalataa galchi.</string>
+    <string name="advanced_berry_recommendation">1. Firii fi baala miidhaman balleessi.\n2. Dawaa funyoo qoratame fayyadami.\n3. Qolaa qotuu fi qopheessuun qilleensa akka seenu taasisi.\n4. Bishaan gara gubbaa irraa hin buusin.\n5. Mallattoolee haaraa torbaan torbaan ilaali.</string>
+    <string name="advanced_wilt_recommendation">1. Biqiltoota miidhaman balleessi.\n2. Meeshaalee erga fayyadamee booda qulqulleessi.\n3. Dirree dhukkubni keessa jiru irratti hin biqilchin.\n4. Qonna jijjiiramaa fayyadami.\n5. Sanyii jajjaboo filadhu yoo jiraate.</string>
+    <string name="advanced_rust_recommendation">1. Dawaa kopparii qabuu yeroo jalqaba mallattoo fayyadami.\n2. Baala miidhaman balleessi.\n3. Fageenya biqiltootaa sirriitti eegii.\n4. Sanyii bunaa jajjaboo filadhu.\n5. Qulqullina lafa eegii.</string>
+    <string name="advanced_unknown_recommendation">Beekumsa dabalataa fi gorsa argachuuf ogeessa bunaa ykn gorsaa naannoo dubbisi.</string>
+    <string name="detection_results">Bu\'aawwan Beekuu</string>
+    
+    <!-- History Screen -->
+    <string name="history_title">Seenaa Beekuu</string>
+    <string name="no_history">Seenaan beekuu hin jiru</string>
+    <string name="clear_history">Seenaa Haquu</string>
+    <string name="detection_history">Seenaa Beekuu</string>
+    <string name="no_detection_history">Seenaan beekuu hin jiru</string>
+    <string name="basic_information">Odeeffannoo Bu\'uuraa</string>
+    <string name="expert_information">Odeeffannoo Ogeessaa</string>
+    <string name="notes">Yaadannoo</string>
+    <string name="location_not_available">Bakki hin galmoofne</string>
+    <string name="weather_not_available">Haalli qilleensaa hin galmoofne</string>
+    <string name="soil_type_not_available">Gosti biyyee hin galmoofne</string>
+    <string name="plant_age_not_available">Umurii biqiltuu hin galmoofne</string>
+    <string name="no_notes_available">Yaadannoon hin jiru</string>
+    
+    <!-- Settings Screen -->
+    <string name="appearance">Bifa</string>
+    <string name="dark_mode">Bifa Dukkana</string>
+    <string name="language">Afaan</string>
+    <string name="select_language">Afaan Filadhu</string>
+    <string name="cancel">Dhiisi</string>
+    <string name="ok">Tole</string>
+    <string name="version">Fooyya\'aa 1.0.0</string>
+    <string name="settings_title">Qindaawaa</string>
+    <string name="theme_settings">Qindaawaa Bifa</string>
+    <string name="language_settings">Qindaawaa Afaanii</string>
+    
+    <!-- About Screen -->
+    <string name="about_title">Waa\'ee</string>
+    <string name="about_us">Waa\'ee Keenya</string>
+    <string name="team_title">Garee Keenya</string>
+    <string name="team_description">Nuti garee Yuunivarsiitii Dillaa keessatti Dhukkuba Buna AI\'n beekuu irratti hojjetu.</string>
+    <string name="team_leader">Hogganaa Garee</string>
+    <string name="team_member">Miseensa Garee</string>
+    <string name="contact_us">Nu Qunnamaa</string>
+    <string name="about_app">Waa\'ee Appii</string>
+    <string name="about_app_title">Waa\'ee Appii</string>
+    <string name="about_description">Dhukkuba Buna Beekuu appii mobaayilii haaraa kan dhukkuba biqiltoota bunaa AI\'n beekuu fi gorsa kennuudha.</string>
+    <string name="contact_info">Imeelii: support@coffeedisease.com\nMarsariitii: www.coffeedisease.com</string>
+    <string name="about_app_description">Dhukkuba Buna Beekuu furmaata haaraa kan dhukkuba biqiltoota bunaa beekuu fi gorsa kennuudha.</string>
+    <string name="developed_at">Yuunivarsiitii Dillaa keessatti jaalalan qophaa\'e ❤️</string>
+    
+    <!-- Disease Names -->
+    <string name="coffee_berry_disease">Dhukkuba Firii Bunaa (CBD)</string>
+    <string name="coffee_wilt_disease">Dhukkuba Goguu Bunaa (CWD)</string>
+    <string name="coffee_rust_disease">Dhukkuba Sibiila Bunaa (CRD)</string>
+    <string name="disease_leaf_rust">Dhukkuba Sibiila Baala</string>
+    <string name="disease_leaf_spot">Dhukkuba Madaa Baala</string>
+    <string name="unknown_disease">Dhukkuba Hin Beekamne</string>
+    
+    <!-- Disease Recommendations -->
+    <string name="berry_recommendation">Dhukkuba Firii Bunaaf: Dawaa siifrii qabu fayyadami, qulqullina qonnaa eegi, firii miidhame balleessi. Bishaan akka yaatu fi qilleensi akka seenu taasisi.</string>
+    <string name="wilt_recommendation">Dhukkuba Goguu Bunaaf: Biqiltoota miidhaman balleessi, meeshaalee qonna dhibee hin qabne fayyadami, qulqullina qonnaa eegi. Yeroo qottu hidda akka hin miidhamnetti of eeggadhu.</string>
+    <string name="rust_recommendation">1. Baala miidhame balleessi\n2. Qilleensa sirrii taasisi\n3. Dawaa siifrii qabu fayyadami\n4. Xaa\'oo madaalawaa fayyadami\n5. Yeroo yeroon ilaali</string>
+    <string name="recommendation_leaf_rust">1. Dawaa siifrii qabu fayyadami\n2. Qilleensa sirrii taasisi\n3. Xaa\'oo madaalawaa fayyadami\n4. Baala miidhame balleessi\n5. Fageenya sirrii eegi</string>
+    <string name="recommendation_leaf_spot">1. Baala miidhame balleessi\n2. Dawaa siifrii qabu fayyadami\n3. Bishaan akka yaatu taasisi\n4. Bishaan rooba irraa of eegi\n5. Biqiltoota fayyaa qabu</string>
+    <string name="recommendation_unknown">Maaloo gorsa sirrii argachuuf ogeessa bunaa gaafadhu.</string>
+    <string name="copy_recommendation">Gorsa Garagalchi</string>
+    
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_amharic">አማርኛ</string>
+    <string name="language_oromifa">Afaan Oromoo</string>
+    <string name="language_gedeo">ጌዴኦኛ</string>
+    
+    <!-- Language Options -->
+    <string-array name="languages">
+        <item>English</item>
+        <item>አማርኛ</item>
+        <item>Afaan Oromoo</item>
+        <item>ጌዴኦኛ</item>
+    </string-array>
+</resources>

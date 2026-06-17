@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">የቡና በሽታ መለያ</string>
+    
+    <!-- Common -->
+    <string name="language">ቋንቋ</string>
+    <string name="scan_now">አሁን ፎቶ አንሳ</string>
+    <string name="back_to_home">ወደ መነሻ ተመለስ</string>
+    <string name="clear_history">ታሪክን አጥፋ</string>
+    
+    <!-- Home Screen -->
+    <string name="app_title">የቡና በሽታ መለያ</string>
+    <string name="app_description">የቡና ተክል በሽታዎችን በቀላሉ በፎቶ ማንሳት ወይም በመጫን ይለዩ። ውጤቱንና የመፍትሄ ሃሳቦችን በብዙ ቋንቋዎች ያግኙ።</string>
+    
+    <!-- Detection Screen -->
+    <string name="camera_permission_required">ካሜራ እንዲከፈት ፈቃድ ያስፈልጋል</string>
+    
+    <!-- Result Screen -->
+    <string name="detection_results">የምርመራ ውጤት</string>
+    <string name="disease_label">የታየው በሽታ: %s</string>
+    <string name="confidence_label">የእርግጠኝነት መጠን: %d%%</string>
+    <string name="recommendations_label">የመፍትሄ ሃሳቦች:</string>
+    <!-- Advanced AI Prompt and Recommendations -->
+    <string name="ai_prompt_label">የAI ዲያግኖሲስ ምእመናን</string>
+    <string name="advanced_berry_prompt">AI: በቅጠልና በፍራፍሬ ላይ የታየው ምልክት የቡና ፍራፍሬ በሽታ መኖሩን ያመለከተ። ይህ በሽታ በተለይ በአርፋ የተቀመጡ ፍራፍሬዎችን በፍጥነት ሊያጠፋ ይችላል። እባክዎ አሁኑኑ ይህን ድርጊት ይወስዱ።</string>
+    <string name="advanced_wilt_prompt">AI: ተክሉ የቡና ጠላት በሽታ ምልክቶችን አሳይቷል። ይህ በሽታ ተክሎችን በፍጥነት ሊያርግጥ እና ሊያስወግድ ይችላል። በቅድሚያ መረጃ ማግኘት አስፈላጊ ነው።</string>
+    <string name="advanced_rust_prompt">AI: የቡና ቅጠል ዝገት በሽታ ተገኝቷል። ይህ ፈንገስ በፍጥነት ይሰራበታል እና በማይታወቅ ሁኔታ ከተቀመጡ ተክሎች የሚያወጣ ሊሆን ይችላል።</string>
+    <string name="advanced_unknown_prompt">AI: በትክክል ምርመራ ማድረግ አልተቻለም። እባክዎ የግብርና ባለሙያ ወይም ተጨማሪ ምስሎች ያቅርቡ።</string>
+    <string name="advanced_berry_recommendation">1. የተያዙ ፍራፍሬዎችንና ቅጠሎችን ያስወግዱ።\n2. ተመካከል የሚሆኑ ፈንገሶችን ይዘው ይህን በሽታ ይቆጣጠሩ።\n3. በመቆረጥ አየር ዝውውርን ያሻሽሉ።\n4. ከላይ የሚሆነውን የጠጣ መያዣ ይቆርጡ።\n5. በየሳምኑ አዲስ ምልክቶችን ይቆጣጠሩ።</string>
+    <string name="advanced_wilt_recommendation">1. የተያዙ ተክሎችን ያስወግዱ።\n2. መሳሪያዎችን ከመጠቀም በኋላ ያጽዱ።\n3. በተያዙ አፈር ውስጥ አትተክሉ።\n4. የተለያዩ አትክልቶችን በተደጋጋሚ ይተክሉ።\n5. የተቋቋሙ የተክል ዓይነቶችን ይፈልጉ።</string>
+    <string name="advanced_rust_recommendation">1. የኮፐር ያለውን ፈንገስ ማቆጣጠሪያ ይጠቀሙ።\n2. የተያዙ ቅጠሎችን ያስወግዱ።\n3. ተገቢውን የአየር ዝውውር ይደርሱ።\n4. የተቋቋሙ የቡና ዓይነቶችን ይጠቀሙ።\n5. የአፈሩን ማቀናበሪያ ይተኩሩ።</string>
+    <string name="advanced_unknown_recommendation">እባክዎ የቡና በሽታ ባለሙያ ወይም የአካባቢ መምህራን ያማክሩ።</string>
+    
+    <!-- Disease Names -->
+    <string name="disease_leaf_rust">የቡና ቅጠል ዝገት በሽታ</string>
+    <string name="disease_leaf_spot">የቡና ቅጠል ነጥብ በሽታ</string>
+    
+    <!-- Recommendations -->
+    <string name="recommendation_leaf_rust">1. መዳብ ያለው ፀረ-ፈንገስ ይጠቀሙ\n2. የአየር ዝውውርን ያሻሽሉ\n3. ተገቢውን የተክል ርቀት ይጠቀሙ\n4. የተጎዱ ቅጠሎችን ያስወግዱ\n5. የእርጥበት መጠንን ይከታተሉ</string>
+    <string name="recommendation_leaf_spot">1. የተጎዱ ቅጠሎችን ያስወግዱ\n2. ተገቢውን ፀረ-ፈንገስ ይጠቀሙ\n3. ተገቢውን የውሃ ፍሰት ያረጋግጡ\n4. ከላይ የሚደረግ መስኖን ያስወግዱ\n5. የተክሉን ምግብነት ይጠብቁ</string>
+    <string name="recommendation_unknown">እባክዎ ለትክክለኛ ምርመራና ሕክምና የቡና እርሻ ባለሙያን ያማክሩ</string>
+    
+    <!-- Navigation -->
+    <string name="nav_home">መነሻ</string>
+    <string name="detection">ምርመራ</string>
+    <string name="history">ታሪክ</string>
+    <string name="settings">ቅንብሮች</string>
+    <string name="detect">ለይ</string>
+    <string name="home">መነሻ</string>
+    <string name="about">ስለ መተግበሪያው</string>
+    <string name="nav_detect">ምርመራ ጀምር</string>
+    <string name="copy_recommendation">የመፍትሄ ሃሳቦችን ቅዳ</string>
+    
+    <!-- Languages -->
+    <string name="language_english">English</string>
+    <string name="language_amharic">አማርኛ</string>
+    <string name="language_gedeo">ጌዴኦኛ</string>
+    
+    <!-- New strings -->
+    <string name="welcome_message">እንኳን ወደ የቡና በሽታ መለያ በደህና መጡ</string>
+    <string name="start_detection">ምርመራ ጀምር</string>
+    <string name="app_logo">የመተግበሪያ ምልክት</string>
+    <string name="view_history">ታሪክ ይመልከቱ</string>
+    <string name="take_photo">ፎቶ አንሳ</string>
+    <string name="choose_photo">ፎቶ ምረጥ</string>
+    <string name="analyze">ተንትን</string>
+    <string name="detection_title">የበሽታ ምርመራ</string>
+    <string name="analyzing">ፎቶውን በመመርመር ላይ…</string>
+    <string name="camera">ካሜራ</string>
+    <string name="gallery">ጋለሪ</string>
+    <string name="select_image">ፎቶ ይምረጡ</string>
+    <string name="capture_image">ፎቶ ያንሱ</string>
+    <string name="select_from_gallery">ከጋለሪ ይምረጡ</string>
+    <string name="detect_disease">በሽታ ለይ</string>
+    <string name="failed_load_image">ፎቶውን መጫን አልተቻለም</string>
+    <string name="error_during_detection">በምርመራው ወቅት ስህተት ተፈጥሯል</string>
+    <string name="detection_error">ምርመራው አልተሳካም</string>
+    <string name="success">ተሳክቷል</string>
+    <string name="error">ስህተት</string>
+    <string name="result_title">የምርመራ ውጤት</string>
+    <string name="disease_name">በሽታ: %1$s</string>
+    <string name="confidence_level">የእርግጠኝነት መጠን: %1$d%%</string>
+    <string name="recommendations">የመፍትሄ ሃሳቦች</string>
+    <string name="scan_again">እንደገና ፈትሽ</string>
+    <string name="history_title">የምርመራ ታሪክ</string>
+    <string name="no_history">የምርመራ ታሪክ የለም</string>
+    <string name="detection_history">የምርመራ ታሪክ</string>
+    <string name="no_detection_history">የምርመራ ታሪክ አልተገኘም</string>
+    <string name="basic_information">መሰረታዊ መረጃ</string>
+    <string name="expert_information">የባለሙያ መረጃ</string>
+    <string name="notes">ማስታወሻዎች</string>
+    <string name="location_not_available">አካባቢ አልተመዘገበም</string>
+    <string name="weather_not_available">የአየር ሁኔታ መረጃ አልተገኘም</string>
+    <string name="soil_type_not_available">የአፈር አይነት አልተመዘገበም</string>
+    <string name="plant_age_not_available">የተክሉ እድሜ አልተመዘገበም</string>
+    <string name="no_notes_available">ተጨማሪ ማስታወሻዎች የሉም</string>
+    <string name="appearance">ገጽታ</string>
+    <string name="dark_mode">ጨለማ ሁነታ</string>
+    <string name="select_language">ቋንቋ ይምረጡ</string>
+    <string name="cancel">ሰርዝ</string>
+    <string name="ok">እሺ</string>
+    <string name="version">ስሪት 1.0.0</string>
+    <string name="settings_title">ቅንብሮች</string>
+    <string name="theme_settings">የገጽታ ቅንብሮች</string>
+    <string name="language_settings">የቋንቋ ቅንብሮች</string>
+    <string name="about_title">ስለ እኛ</string>
+    <string name="about_us">ስለ እኛ</string>
+    <string name="team_title">የእኛ ቡድን</string>
+    <string name="team_description">እኛ የዲላ ዩኒቨርሲቲ ቡድን ሆነን የቡና በሽታዎችን በሰው ሰራሽ አእምሮ ለመለየት እየሰራን ነው።</string>
+    <string name="team_leader">የቡድን መሪ</string>
+    <string name="team_member">የቡድን አባል</string>
+    <string name="contact_us">ያግኙን</string>
+    <string name="about_app">ስለ መተግበሪያው</string>
+    <string name="about_app_title">ስለ መተግበሪያው</string>
+    <string name="about_description">የቡና በሽታ መለያ አዲስ የሞባይል መተግበሪያ ሆኖ የቡና አርሶ አደሮች የተክል በሽታዎችን በሰው ሰራሽ አእምሮ እንዲለዩና እንዲቆጣጠሩ የሚያስችል ነው።</string>
+    <string name="contact_info">ኢሜይል: support@coffeedisease.com\nድረ-ገጽ: www.coffeedisease.com</string>
+    <string name="about_app_description">የቡና በሽታ መለያ አዲስ መፍትሄ ሆኖ የቡና አርሶ አደሮች የተክል በሽታዎችን በቀላሉ እንዲለዩና እንዲቆጣጠሩ የሚያስችል ነው።</string>
+    <string name="developed_at">በዲላ ዩኒቨርሲቲ በፍቅር የተሰራ ❤️</string>
+    <string name="coffee_berry_disease">የቡና ፍሬ በሽታ (CBD)</string>
+    <string name="coffee_wilt_disease">የቡና መጠወልገል በሽታ (CWD)</string>
+    <string name="coffee_rust_disease">የቡና ዝገት በሽታ (CRD)</string>
+    <string name="unknown_disease">ያልታወቀ በሽታ</string>
+    <string name="berry_recommendation">ለቡና ፍሬ በሽታ: መዳብ ያለው ፀረ-ፈንገስ ይጠቀሙ፣ የእርሻ ንጽህናን ይጠብቁ፣ የተጎዱ ፍሬዎችን ያስወግዱ። የውሃ ፍሰትና የአየር ዝውውር እንዲኖር ያድርጉ።</string>
+    <string name="wilt_recommendation">ለቡና መጠወልገል በሽታ: የተጎዱ ተክሎችን አስወግደው ያቃጥሉ፣ በሽታ የሌለባቸውን የተክል ቁሳቁሶችን ይጠቀሙ፣ የእርሻ ንጽህናን ይጠብቁ። በማረስ ወቅት የስር ጉዳት እንዳይደርስ ይጠንቀቁ።</string>
+    <string name="rust_recommendation">1. የተጎዱ ቅጠሎችን ያስወግዱ\n2. የአየር ዝውውርን ያሻሽሉ\n3. ተገቢውን ፀረ-ፈንገስ ይጠቀሙ\n4. ተገቢውን የተክል ርቀት ይጠቀሙ\n5. በየጊዜው ይከታተሉ</string>
+    <string name="language_oromifa">አፋን ኦሮሞ</string>
+    <string-array name="languages">
+        <item>English</item>
+        <item>አማርኛ</item>
+        <item>አፋን ኦሮሞ</item>
+        <item>ጌዴኦኛ</item>
+    </string-array>
+</resources>
